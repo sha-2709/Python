@@ -1,0 +1,87 @@
+print("Hello World")
+# Single line comment: Ctrl + /
+# Multiple line comment: """ -----"""
+
+#PRINT THE POEM TWINKLE TWINKLE LITTLE STAR 
+
+
+# print("Twinkle, twinkle, little star,
+# How I wonder what you are!
+# Up above the world so high,
+# Like a diamond in the sky.
+
+# When the blazing sun is gone,
+# When he nothing shines upon,                      - Shows error if we use double quotes (" -- ") so instead we need to use triple single quotes (''' ----- ''')
+# Then you show your little light,                  - beacuse "" is used for single line only 
+# Twinkle, twinkle, all the night.
+
+# Then the trav'ller in the dark,
+# Thanks you for your tiny spark,
+# He could not see which way to go,
+# If you did not twinkle so.
+
+# In the dark blue sky you keep,
+# And often thro' my curtains peep,
+# For you never shut your eye,
+# Till the sun is in the sky.
+
+# 'Tis your bright and tiny spark,
+# Lights the trav'ller in the dark:
+# Tho' I know not what you are,
+# Twinkle, twinkle, little star.")
+
+print('''Twinkle, twinkle, little star,
+How I wonder what you are!
+Up above the world so high,
+Like a diamond in the sky.
+
+When the blazing sun is gone,
+When he nothing shines upon,
+Then you show your little light,
+Twinkle, twinkle, all the night.
+
+Then the trav'ller in the dark,
+Thanks you for your tiny spark,
+He could not see which way to go,
+If you did not twinkle so.
+
+In the dark blue sky you keep,
+And often thro' my curtains peep,
+For you never shut your eye,
+Till the sun is in the sky.
+
+'Tis your bright and tiny spark,
+Lights the trav'ller in the dark:
+Tho' I know not what you are,
+Twinkle, twinkle, little star.''')
+
+#INSTALL AN EXTERNAL MODULE AND USE IT TO PERFORM AN OPERATION OF YOUR INTEREST.
+
+
+import pyttsx3
+engine = pyttsx3.init()
+
+# For Mac, If you face error related to "pyobjc" when running the `init()` method :
+# Install 9.0.1 version of pyobjc : "pip install pyobjc>=9.0.1"
+
+engine.say("I will speak this text")
+engine.runAndWait()
+
+#WRITE A PYTHON PROGRAM TO PRINT THE CONTENTS OF A DIRECTORY USING THE OS MODULE.SEARCH ONLINE FOR THE FUNCTION WHICH DOES THAT.
+
+import os
+
+# Specify the directory path
+directory = input("Enter the directory path: ")
+
+try:
+    contents = os.listdir(directory)
+
+    print("\nContents of the directory:")
+    for item in contents:
+        print(item)
+
+except FileNotFoundError:
+    print("Error: Directory not found.")
+except PermissionError:
+    print("Error: Permission denied.")
